@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  /* Surface & background */
+  --color-background:             var(--background);
+  --color-on-background:          var(--on-background);
+  --color-surface:                var(--surface);
+  --color-on-surface:             var(--on-surface);
+  --color-on-surface-variant:     var(--on-surface-variant);
+  --color-on-surface-faint:       var(--on-surface-faint);
+  --color-surface-variant:        var(--surface-variant);
+  --color-surface-sunken:         var(--surface-sunken);
+  --color-surface-lowest:         var(--surface-container-lowest);
+  --color-surface-low:            var(--surface-container-low);
+  --color-surface-container:      var(--surface-container);
+  --color-surface-high:           var(--surface-container-high);
+  --color-surface-highest:        var(--surface-container-highest);
+
+  /* Outlines */
+  --color-outline:                var(--outline);
+  --color-outline-variant:        var(--outline-variant);
+
+  /* Status */
+  --color-error:                  var(--error);
+  --color-error-container:        var(--error-container);
+  --color-positive:               var(--positive);
+  --color-negative:               var(--negative);
+
+  /* Accent / primary */
+  --color-primary:                var(--primary);
+  --color-on-primary:             var(--on-primary);
+  --color-primary-container:      var(--primary-container);
+  --color-on-primary-container:   var(--on-primary-container);
+  --color-primary-soft:           var(--primary-soft);
+
+  /* Border radius tokens */
+  --radius-card:    24px;
+  --radius-modal:   28px;
+  --radius-chip:    100px;
+  --radius-input:   14px;
+  --radius-tile:    12px;
+}

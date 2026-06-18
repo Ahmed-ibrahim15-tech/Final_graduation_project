@@ -1,0 +1,8 @@
+node_modules/
+npm-debug.log*
+*.tar
+.DS_Store
+
+# NOTE: src/config/.env is intentionally committed for this graduation project.
+# It's a private repo and secrets-in-repo is a deliberate choice, so the Render
+# deploy is turnkey (the app self-configures from this file at runtime).
